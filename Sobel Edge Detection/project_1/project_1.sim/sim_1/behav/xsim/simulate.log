@@ -1,0 +1,21 @@
+Time resolution is 1 ps
+[SOBEL] Reading input: input_gray.memh
+WARNING: File input_gray.memh referenced from process on E:/Study/Semester_07/EE587 Digital Systems Design and Synthesis/Project/Milestone 1/sobel_filter.sv at line 24 cannot be opened for reading. Please ensure that this file is available in the current working directory or parent directory of xsim.dir location specified via -xsimdir switch.
+[SOBEL] Writing output: dut_output.memh
+[SOBEL] Done.
+[TB] Reading reference: reference_output.memh
+WARNING: File reference_output.memh referenced from process on E:/Study/Semester_07/EE587 Digital Systems Design and Synthesis/Project/Milestone 1/tb_sobel.sv at line 42 cannot be opened for reading. Please ensure that this file is available in the current working directory or parent directory of xsim.dir location specified via -xsimdir switch.
+[TB] Reading DUT output: dut_output.memh
+[TB] MISMATCH @0: DUT=00 REF=xx
+[TB] MISMATCH @1: DUT=00 REF=xx
+[TB] MISMATCH @2: DUT=00 REF=xx
+[TB] MISMATCH @3: DUT=00 REF=xx
+[TB] MISMATCH @4: DUT=00 REF=xx
+[TB] MISMATCH @5: DUT=00 REF=xx
+[TB] MISMATCH @6: DUT=00 REF=xx
+[TB] MISMATCH @7: DUT=00 REF=xx
+[TB] MISMATCH @8: DUT=00 REF=xx
+[TB] MISMATCH @9: DUT=00 REF=xx
+[TB] FAIL: 40960 mismatches out of 40960 pixels.
+[TB] Writing dut_output.pgm
+$finish called at time : 1 ns : File "E:/Study/Semester_07/EE587 Digital Systems Design and Synthesis/Project/Milestone 1/tb_sobel.sv" Line 73

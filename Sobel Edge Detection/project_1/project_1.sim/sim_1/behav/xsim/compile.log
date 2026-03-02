@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "E:/Study/Semester_07/EE587 Digital Systems Design and Synthesis/Project/Milestone 1/sobel_filter.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sobel_filter
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "E:/Study/Semester_07/EE587 Digital Systems Design and Synthesis/Project/Milestone 1/tb_sobel.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_sobel
